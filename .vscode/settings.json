@@ -1,5 +1,8 @@
-{
-  "github.copilot.editor.enableAutoCompletions": false,
-  "github.copilot.inlineSuggest.enable": false,
-  "chat.disableAIFeatures": true
-}
+// You can uncomment this if you don't want github inline suggestions.
+
+
+// {
+//   "github.copilot.editor.enableAutoCompletions": false,
+//   "github.copilot.inlineSuggest.enable": false,
+//   "chat.disableAIFeatures": true
+// }
